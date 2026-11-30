@@ -241,10 +241,11 @@ let arrayLetraHJuegosPS3 = [
                     ];
 
 let arrayLetraIJuegosPS3 = [
-                     ["recursos/letraI/inversion.webp", "Inversion", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,45 GB <br>"],                     
                      ["recursos/letraI/infame.webp", "inFamous", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,12 GB <br>"],
                      ["recursos/letraI/infame2.webp", "inFamous 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 14,20 GB <br>"],
                      ["recursos/letraI/festival.webp", "inFamous Festival of Blood", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br>"],                     
+                     ["recursos/letraI/injustice.webp", "Injustice Gods Among Us Ultimate Edition", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br>"],                     
+                     ["recursos/letraI/inversion.webp", "Inversion", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,45 GB <br>"],                     
 
                      //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
                     ];
@@ -317,6 +318,7 @@ let arrayLetraMJuegosPS3 = [
                     ];
 
 let arrayLetraNJuegosPS3 = [
+                     ["recursos/letraN/kuni.jpg", "Ni no Kuni Wrath of the White Witch", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje, Apuestas <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraN/nier.webp", "Nier Replicant", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Audio en japonés, subtítulos en español"],
                      ["recursos/letraN/ninja1.webp", "Ninja Gaiden Sigma", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
                      ["recursos/letraN/ninja2.webp", "Ninja Gaiden Sigma 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
@@ -374,6 +376,7 @@ let arrayLetraRJuegosPS3 = [
 let arrayLetraSJuegosPS3 = [
                      ["recursos/letraS/shovel.jpg", "Shovel Knight", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraS/split.webp", "Split/Second", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],    
+                     ["recursos/letraS/dogs.jpg", "Sleeping Dogs", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje, Drogas <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraS/syndicate.webp", "Syndicate", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
                      ["recursos/letraS/specops.webp", "Spec Ops The Line", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
                      ["recursos/letraS/serio.webp", "Serious Sam 3 BFE", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
