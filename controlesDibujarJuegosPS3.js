@@ -189,6 +189,7 @@ let arrayLetraEJuegosPS3 = [
                     ];
 
 let arrayLetraFJuegosPS3 = [
+                     ["recursos/letraF/flashback.webp", "Flashback", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraF/ffx.jpg", "Final Fantasy X & X-2 HD", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 23,00 GB"],
                      ["recursos/letraF/ffxiii.jpg", "Final Fantasy XIII", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 44,60 GB"],                     
                      ["recursos/letraF/ffxiii2.webp", "Final Fantasy XIII-2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 14,30 GB"],                     
@@ -212,7 +213,8 @@ let arrayLetraFJuegosPS3 = [
                     ];
 
 let arrayLetraGJuegosPS3 = [
-                     ["recursos/letraG/gforce.webp", "G-Force", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 3,85 GB"],
+                     ["recursos/letraG/gforce.webp", "G-Force", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 3,85 GB"],
+                     ["recursos/letraG/guaca.jpg", "Guacamelee", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraG/generador.jpg", "Generador Rex Agente de Providencia", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 3,90 GB"],                     
                      ["recursos/letraG/ghost.jpg", "Ghostbusters", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 12,60 GB"],                     
                      ["recursos/letraG/gtav.webp", "Grand Theft Auto V", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, violencia, apuestas <br> <b>En español</b> <br> <b>Peso:</b> 17,40 GB"],                     
