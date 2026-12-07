@@ -6,11 +6,12 @@ let arrayLetra0JuegosPS3 = [
                     ];
 
 let arrayLetraAJuegosPS3 = [
-                     ["recursos/letraA/aceCombatAssaultHorizon.jpg", "Ace Combat - Assault Horizon", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, sangre, Temas levemente sugerentes, Lenguaje, Referencias al alcohol <br> <b>En español</b> <br> <b>Peso:</b> 7,04 GB"],
                      ["recursos/letraA/ATnameless.webp", "Adventure Time - Secret of the Nameless Kingdom", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia de dibujos animados, travesuras cómicas<br> <b>En español</b> <br> <b>Peso:</b> 578 MB"],
                      ["recursos/letraA/ATdungeon.webp", "Adventure Time - Explore the dungeon because I don't know", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia de dibujos animados, travesuras cómicas<br> <b>En español</b> <br> <b>Peso:</b> 1,08 GB"],
                      ["recursos/letraA/ATinvestigations.webp", "Adventure Time - Finn & Jake Investigations", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia de dibujos animados, travesuras cómicas<br> <b>En español</b> <br> <b>Peso:</b> 1,47 GB"],
                      ["recursos/letraA/tintin.webp", "Adventures of Tintin", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia de dibujos animados<br> <b>En español</b> <br> <b>Peso:</b> 7,30 GB"],
+                     ["recursos/letraA/aceCombatAssaultHorizon.jpg", "Ace Combat - Assault Horizon", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, sangre, Temas levemente sugerentes, Lenguaje, Referencias al alcohol <br> <b>En español</b> <br> <b>Peso:</b> 7,04 GB"],
+                     ["recursos/letraA/aceInfinity.webp", "Ace Combat - Infinity", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 5,10 GB"],                     
                      ["recursos/letraA/airConflictsPacific.jpg", "Air Conflicts - Pacific Carriers", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Sangre y lenguaje leves, violencia<br> <b>En español</b> <br> <b>Peso:</b> 3,19 GB"],
                      ["recursos/letraA/airConflictsSecret.webp", "Air Conflicts - Secret Wars", "<b>Edad recomendada:</b> 13+ <br> <b>Contenido:</b> Sangre, lenguaje, violencia<br> <b>En español</b> <br> <b>Peso:</b> 2,57 GB"],
                      ["recursos/letraA/airConflictsVietnam.webp", "Air Conflicts - Vietnam", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Sangre, lenguaje, violencia<br> <b>En español</b> <br> <b>Peso:</b> 4,76 GB"],
@@ -44,7 +45,7 @@ let arrayLetraAJuegosPS3 = [
 let arrayLetraBJuegosPS3 = [
                      ["recursos/letraB/bakuganBattle.jpg", "Bakugan Battle Brawlers", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 4,25 GB"],
                      ["recursos/letraB/bakuganCore.jpg", "Bakugan Defenders of the Core", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 4,80 GB"],
-                     ["recursos/letraB/bolt.webp", "Bolt", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 7,66 GB"],
+                     ["recursos/letraB/bolt.webp", "Bolt", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,66 GB"],
                      ["recursos/letraB/valiente.webp", "Brave (Valiente)", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 2,87 GB"],                     
                      ["recursos/letraB/batmanOrigins.webp", "Batman Arkham Origins", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 14,3 GB"],
                      ["recursos/letraB/batmanAsylum.webp", "Batman Arkham Asylum GOTY Edition", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 9,41 GB"],  
@@ -107,6 +108,7 @@ let arrayLetraCJuegosPS3 = [
                      ["recursos/letraC/cojblood.webp", "Call Of Juarez Bound In Blood", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,67 GB"],
                      ["recursos/letraC/cojcartel.webp", "Call Of Juarez The Cartel", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 5,25 GB"],
                      ["recursos/letraC/cojgunslinger.jpg", "Call Of Juarez Gunslinger", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>Idioma por determinar</b> <br> <b>Peso:</b> 1,93 GB"],
+                     ["recursos/letraC/csgo.webp", "Counter-Strike Global Offensive", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraC/america.webp", "Captain America Super Soldier", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 6,48 GB"],
                      ["recursos/letraC/cartoon.webp", "Cartoon Network Punch Time Explosion XL", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 3,39 GB"],
                      ["recursos/letraC/castle1.webp", "Castlevania Lords Of Shadow 1", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 11,90 GB"],
@@ -120,7 +122,7 @@ let arrayLetraCJuegosPS3 = [
                     ];
 
 let arrayLetraDJuegosPS3 = [
-                     ["recursos/letraD/ducktales.webp", "Ducktales Remastered", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 900 MB"],
+                     ["recursos/letraD/ducktales.webp", "Ducktales Remastered", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 900 MB"],
                      ["recursos/letraD/universe.webp", "Disney Universe", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 5,55 GB"],
                      ["recursos/letraD/infinity1.webp", "Disney Infinity", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 8,28 GB"],
                      ["recursos/letraD/infinity2.webp", "Disney Infinity 2.0", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 8,97 GB"],
@@ -141,7 +143,8 @@ let arrayLetraDJuegosPS3 = [
                      ["recursos/letraD/void.webp", "Dark Void", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 4,99 GB"],
                      ["recursos/letraD/siders1.webp", "Darksiders", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 18,80 GB"],
                      ["recursos/letraD/siders2.jpg", "Darksiders 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,74 GB"],
-                     ["recursos/letraD/doom3.jpg", "Doom 3 BFG Edition", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"],                     
+                     ["recursos/letraD/doom3.jpg", "Doom 3 BFG Edition", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"],                     
+                     ["recursos/letraD/doomClassic.jpg", "Doom Classic Collection", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En inglés</b> <br> <b>Peso:</b> 7,27 GB"],                     
                      ["recursos/letraD/island.webp", "Dead Island GOTY", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 5,72 GB"],
                      ["recursos/letraD/islandrip.webp", "Dead Island Riptide Complete Edition", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,51 GB"],
                      ["recursos/letraD/dr2off.jpg", "Dead Rising 2 Off The Record", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 5,59 GB"],
@@ -174,7 +177,7 @@ let arrayLetraDJuegosPS3 = [
                     ];
 
 let arrayLetraEJuegosPS3 = [
-                     ["recursos/letraE/mickey.webp", "Epic Mickey 2 The Power Of Two", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 6,55 GB"],
+                     ["recursos/letraE/mickey.webp", "Epic Mickey 2 The Power Of Two", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 6,55 GB"],
                      ["recursos/letraE/chavo.webp", "El Chavo Kart", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> 2,13 GB"],
                      ["recursos/letraE/sonata.webp", "Eternal Sonata", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraE/enemy.webp", "Enemy Front", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 4,82 GB"],
@@ -207,9 +210,7 @@ let arrayLetraFJuegosPS3 = [
                      ["recursos/letraF/far4.webp", "Far Cry 4", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 9,63 GB"],                     
                      ["recursos/letraF/miedo.jpg", "F.E.A.R", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,83 GB"],
                      ["recursos/letraF/miedo2.jpg", "F.E.A.R 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 4,04 GB"],
-                     ["recursos/letraF/miedo3.jpg", "F.E.A.R 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 13,00 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraF/miedo3.jpg", "F.E.A.R 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 13,00 GB"],                                                                       
                     ];
 
 let arrayLetraGJuegosPS3 = [
@@ -230,16 +231,13 @@ let arrayLetraGJuegosPS3 = [
                      ["recursos/letraG/origins.jpg", "God Of War Origins", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 22,30 GB <br> <b>Nota: </b> Trae Chains of Olympus y Ghost of Sparta"],
                      ["recursos/letraG/warCollection.jpg", "God Of War Collection", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 23,20 GB <br> <b>Nota: </b> Trae el 1 y 2"],
                      ["recursos/letraG/war3.webp", "God Of War 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 40,20 GB"],
-                     ["recursos/letraG/waras.webp", "God Of War Ascension", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 46,10 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraG/waras.webp", "God Of War Ascension", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 46,10 GB"],                                                                       
                     ];
 
 let arrayLetraHJuegosPS3 = [
                      ["recursos/letraH/half.webp", "Half-Life", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Emulado de PS2"],
-                     ["recursos/letraH/hitman.jpg", "Hitman Absolution", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 16,30 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraH/hitman.jpg", "Hitman Absolution", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 16,30 GB"],                                                                       
+                     ["recursos/letraH/homefront.webp", "Homefront", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                    
                     ];
 
 let arrayLetraIJuegosPS3 = [
@@ -248,15 +246,11 @@ let arrayLetraIJuegosPS3 = [
                      ["recursos/letraI/infame2.webp", "inFamous 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 14,20 GB <br>"],
                      ["recursos/letraI/festival.webp", "inFamous Festival of Blood", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br>"],                     
                      ["recursos/letraI/injustice.webp", "Injustice Gods Among Us Ultimate Edition", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br>"],                     
-                     ["recursos/letraI/inversion.webp", "Inversion", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,45 GB <br>"],                     
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraI/inversion.webp", "Inversion", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,45 GB <br>"],                                                                                     
                     ];
 
 let arrayLetraJJuegosPS3 = [
-                     ["recursos/letraJ/just.jpg", "Just Cause 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,56 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraJ/just.jpg", "Just Cause 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,56 GB"],                                                                       
                     ];
 
 let arrayLetraKJuegosPS3 = [
@@ -265,8 +259,7 @@ let arrayLetraKJuegosPS3 = [
                      ["recursos/letraK/killzone1.webp", "Killzone", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,45 GB"],
                      ["recursos/letraK/killzone2.jpg", "Killzone 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 12,30 GB"],
                      ["recursos/letraK/killzone3.webp", "Killzone 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 41,80 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraK/killer.jpg", "Killer Is Dead", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                       
                     ];
 
 let arrayLetraLJuegosPS3 = [
@@ -321,27 +314,25 @@ let arrayLetraMJuegosPS3 = [
                     ];
 
 let arrayLetraNJuegosPS3 = [
+                     ["recursos/letraN/carbon.webp", "Need For Speed Carbon", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],    
+                     ["recursos/letraN/mw.webp", "Need For Speed Most Wanted 2005", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Emulado de PS2"],                     
                      ["recursos/letraN/kuni.jpg", "Ni no Kuni Wrath of the White Witch", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje, Apuestas <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraN/nier.webp", "Nier Replicant", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Audio en japonés, subtítulos en español"],
                      ["recursos/letraN/ninja1.webp", "Ninja Gaiden Sigma", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
                      ["recursos/letraN/ninja2.webp", "Ninja Gaiden Sigma 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
-                     ["recursos/letraN/ninja3.jpg", "Ninja Gaiden 3 Razor's Edge", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
-                     
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraN/ninja3.jpg", "Ninja Gaiden 3 Razor's Edge", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                                            
                     ];
 
 let arrayLetraOJuegosPS3 = [
                      ["recursos/letraO/okami.webp", "Okami HD", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
                      ["recursos/letraO/orange.webp", "The Orange Box", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br><b>Incluye: </b> Half-Life 2 y sus episodios, Portal 1 y Team Fortress 2"],
                      ["recursos/letraO/ofrr.webp", "Operation Flashpoint Red River", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
-                     ["recursos/letraO/ofdragon.webp", "Operation Flashpoint Dragon Rising", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
-                     
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraO/ofdragon.webp", "Operation Flashpoint Dragon Rising", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                   
                     ];
 
 let arrayLetraPJuegosPS3 = [
-                     ["recursos/letraP/phineas.webp", "Phineas y Ferb - A Través de la 2da Dimension", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 17,10 GB"],
-                     ["recursos/letraP/piratas.jpg", "Piratas del Caribe - En el Fin del Mundo", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 5,69 GB"],
+                     ["recursos/letraP/phineas.webp", "Phineas y Ferb - A Través de la 2da Dimension", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 17,10 GB"],
+                     ["recursos/letraP/piratas.jpg", "Piratas del Caribe - En el Fin del Mundo", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Apuestas <br> <b>En español</b> <br> <b>Peso:</b> 5,69 GB"],
                      ["recursos/letraP/portal.webp", "Portal 2", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraP/prototype.jpg", "Prototype", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> 12,00 GB"],                     
                      ["recursos/letraP/prototype2.webp", "Prototype 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
@@ -352,7 +343,7 @@ let arrayLetraPJuegosPS3 = [
                     ];
 
 let arrayLetraRJuegosPS3 = [
-                     ["recursos/letraR/rata.webp", "Ratatouille", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 5,80 GB"],
+                     ["recursos/letraR/rata.webp", "Ratatouille", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> 5,80 GB"],
                      ["recursos/letraR/rapido.jpg", "Rapido y Furioso Confrontación", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 2,02 GB"],
                      ["recursos/letraR/resonance.webp", "Resonance of Fate", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/remember.webp", "Remember Me", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
@@ -372,8 +363,7 @@ let arrayLetraRJuegosPS3 = [
                      ["recursos/letraR/residenteRevelado2.webp", "Resident Evil Revelations 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/residenteOscuro.webp", "Resident Evil The Darkside Chronicles", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/residenteUmbrella.webp", "Resident Evil The Umbrella Chronicles", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
-                     ["recursos/letraR/residenteVeronica.webp", "Resident Evil Code Veronica X", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraR/residenteVeronica.webp", "Resident Evil Code Veronica X", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                                           
                     ];
 
 let arrayLetraSJuegosPS3 = [
@@ -387,37 +377,27 @@ let arrayLetraSJuegosPS3 = [
                      ["recursos/letraS/slender.webp", "Slender: The Arrival", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Miedo <br> <b>En español</b> <br> <b>Peso:</b> 654,10 MB"],                     
                      ["recursos/letraS/filter1.webp", "Syphon Filter", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? MB <br> <b>Nota: </b> Emulado de PS1"],
                      ["recursos/letraS/filter2.webp", "Syphon Filter 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? MB <br> <b>Nota: </b> Emulado de PS1"],
-                     ["recursos/letraS/filter3.jpg", "Syphon Filter 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? MB <br> <b>Nota: </b> Emulado de PS1"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraS/filter3.jpg", "Syphon Filter 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? MB <br> <b>Nota: </b> Emulado de PS1"],                                                                       
                     ];                    
 
 let arrayLetraTJuegosPS3 = [
-                     ["recursos/letraT/toy3.webp", "Toy Story 3 Toy Box Special Edition", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 6,80 GB"],
-                     ["recursos/letraT/toyMania.webp", "Toy Story Mania", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 2,90 GB"],
-                     ["recursos/letraT/tron.webp", "Tron Evolution", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 4,87 GB"],
+                     ["recursos/letraT/toy3.webp", "Toy Story 3 Toy Box Special Edition", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 6,80 GB"],
+                     ["recursos/letraT/toyMania.webp", "Toy Story Mania", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> 2,90 GB"],
+                     ["recursos/letraT/tron.webp", "Tron Evolution", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 4,87 GB"],
                      ["recursos/letraT/aw2.jpg", "Tom Clancy's Advanced Warfighter 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
-                     ["recursos/letraT/ghostRecon.jpg", "Tom Clancy's Ghost Recon Future Soldier", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraT/ghostRecon.jpg", "Tom Clancy's Ghost Recon Future Soldier", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                 
                     ];
     
 let arrayLetraUJuegosPS3 = [
-                     ["recursos/letraU/up.jpg", "Up", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> CORREGIR GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraU/up.jpg", "Up", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> CORREGIR GB"],                                                                        
                     ];
 
 let arrayLetraWJuegosPS3 = [
-                     ["recursos/letraW/walle.webp", "Wall-E", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> PEGI ESTA CAIDO <br> <b>En español</b> <br> <b>Peso:</b> 5,13 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraW/walle.webp", "Wall-E", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> 5,13 GB"],                                                                     
                     ];
 
 let arrayLetraZJuegosPS3 = [
-                     ["recursos/letraZ/zone.webp", "Zone Of The Enders HD Collection", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraZ/zone.webp", "Zone Of The Enders HD Collection", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                       
                     ];
 
 export function crearOpcionJuego(array){
