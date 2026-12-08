@@ -339,9 +339,7 @@ let arrayLetraPJuegosPS3 = [
                      ["recursos/letraP/prototype.jpg", "Prototype", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> 12,00 GB"],                     
                      ["recursos/letraP/prototype2.webp", "Prototype 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraP/padrino1.webp", "El Padrino - The Don's Edition", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> 8,92 GB"],
-                     ["recursos/letraP/padrino2.webp", "El Padrino 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> 10,60 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraP/padrino2.webp", "El Padrino 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> 10,60 GB"],                                                                       
                     ];
 
 let arrayLetraRJuegosPS3 = [
@@ -349,6 +347,7 @@ let arrayLetraRJuegosPS3 = [
                      ["recursos/letraR/ratchet1a3.webp", "Ratchet & Clank Collection", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Incluye del 1 al 3"],                     
                      ["recursos/letraR/ratchetDeadlocked.webp", "Ratchet Deadlocked", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 3,90 GB <br> <b>Nota:</b> Este es el 4to de la saga"],                     
                      ["recursos/letraR/ratchetTamano.webp", "Ratchet & Clank El Tamaño Importa", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Emulado de PS2, es el 5to de la saga"],                      
+                     ["recursos/letraR/ratchetArmados.webp", "Ratchet & Clank Armados Hasta los Dientes", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Es el 6to de la saga"],                     
                      ["recursos/letraR/rapido.jpg", "Rapido y Furioso Confrontación", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 2,02 GB"],
                      ["recursos/letraR/resonance.webp", "Resonance of Fate", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/remember.webp", "Remember Me", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
