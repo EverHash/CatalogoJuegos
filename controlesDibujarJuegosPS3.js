@@ -348,6 +348,7 @@ let arrayLetraRJuegosPS3 = [
                      ["recursos/letraR/ratchetDeadlocked.webp", "Ratchet Deadlocked", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 3,90 GB <br> <b>Nota:</b> Este es el 4to de la saga"],                     
                      ["recursos/letraR/ratchetTamano.webp", "Ratchet & Clank El Tamaño Importa", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Emulado de PS2, es el 5to de la saga"],                      
                      ["recursos/letraR/ratchetArmados.webp", "Ratchet & Clank Armados Hasta los Dientes", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Es el 6to de la saga"],                     
+                     ["recursos/letraR/ratchetTesoro.webp", "Ratchet & Clank En Busca del Tesoro", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Es el 7mo de la saga"],                     
                      ["recursos/letraR/rapido.jpg", "Rapido y Furioso Confrontación", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 2,02 GB"],
                      ["recursos/letraR/resonance.webp", "Resonance of Fate", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/remember.webp", "Remember Me", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
@@ -368,6 +369,7 @@ let arrayLetraRJuegosPS3 = [
                      ["recursos/letraR/residenteOscuro.webp", "Resident Evil The Darkside Chronicles", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/residenteUmbrella.webp", "Resident Evil The Umbrella Chronicles", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraR/residenteVeronica.webp", "Resident Evil Code Veronica X", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                                           
+                     ["recursos/letraR/redNinja.jpg", "Red Ninja End of Honor", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota:</b> Emulado de PS2"],                    
                     ];
 
 let arrayLetraSJuegosPS3 = [
