@@ -173,8 +173,7 @@ let arrayLetraDJuegosPS3 = [
                      ["recursos/letraD/dirt2.webp", "Dirt 2", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 6,81 GB"],
                      ["recursos/letraD/dirt3.webp", "Dirt 3 Complete Edition", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 6,78 GB"],
                      ["recursos/letraD/dirtshowdown.webp", "Dirt Showdown", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 4,32 GB"],
-                     ["recursos/letraD/dishonored.webp", "Dishonored", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 11,50 GB"],
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraD/dishonored.webp", "Dishonored", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 11,50 GB"],                                                                  
                     ];
 
 let arrayLetraEJuegosPS3 = [
@@ -187,9 +186,7 @@ let arrayLetraEJuegosPS3 = [
                      ["recursos/letraE/oblivion.webp", "The Elder Scrolls IV - Oblivion 5th Aniversary", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 19,30 GB"],
                      ["recursos/letraE/skyrim.webp", "The Elder Scrolls V - Skyrim Legendary Edition", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 12,90 GB"],
                      ["recursos/letraE/within.webp", "The Evil Within", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 6,85 GB"],
-                     ["recursos/letraE/lead.webp", "Eat Lead The Return Of Matt Hazard", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 5,69 GB"],
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraE/lead.webp", "Eat Lead The Return Of Matt Hazard", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 5,69 GB"],                                                                      
                     ];
 
 let arrayLetraFJuegosPS3 = [
@@ -288,9 +285,7 @@ let arrayLetraLJuegosPS3 = [
                      ["recursos/letraL/lanoire.webp", "L.A Noire Complete Edition", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 39,30 GB"],
                      ["recursos/letraL/london.jpg", "Londres 2012", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraL/guardians.jpg", "Legend of the Guardians: The Owls of Ga'Hoole", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
-                     ["recursos/letraL/Legendary.jpg", "Legendary", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
-
-                     //["recursos/letraD/narnia.webp", "Las Cronicas de Narnia: El Principe Caspian", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,27 GB"]                                                                        
+                     ["recursos/letraL/Legendary.jpg", "Legendary", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                                    
                     ];
 
 let arrayLetraMJuegosPS3 = [
@@ -319,6 +314,7 @@ let arrayLetraNJuegosPS3 = [
                      ["recursos/letraN/carbon.webp", "Need For Speed Carbon", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],    
                      ["recursos/letraN/mw.webp", "Need For Speed Most Wanted 2005", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Emulado de PS2"],                     
                      ["recursos/letraN/kuni.jpg", "Ni no Kuni Wrath of the White Witch", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje, Apuestas <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
+                     ["recursos/letraN/bearGold.webp", "Naughty Bear Gold Edition", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
                      ["recursos/letraN/nier.webp", "Nier Replicant", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Audio en japonés, subtítulos en español"],
                      ["recursos/letraN/ninja1.webp", "Ninja Gaiden Sigma", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
                      ["recursos/letraN/ninja2.webp", "Ninja Gaiden Sigma 2", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],
