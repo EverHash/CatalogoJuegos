@@ -249,6 +249,7 @@ let arrayLetraIJuegosPS3 = [
                     ];
 
 let arrayLetraJJuegosPS3 = [
+                     ["recursos/letraJ/jak.jpg", "Jak and Daxter Collection", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 7,87 GB"],
                      ["recursos/letraJ/just.jpg", "Just Cause 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 7,56 GB"],                                                                       
                     ];
 
