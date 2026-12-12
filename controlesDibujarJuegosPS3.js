@@ -235,7 +235,7 @@ let arrayLetraGJuegosPS3 = [
 let arrayLetraHJuegosPS3 = [
                      ["recursos/letraH/half.webp", "Half-Life", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Emulado de PS2"],
                      ["recursos/letraH/hitman.jpg", "Hitman Absolution", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 16,30 GB"],                                                                       
-                     ["recursos/letraH/hitmanT.webp", "Hitman HD Trilogy", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 8,83 GB"],                     
+                     ["recursos/letraH/hitmanT.webp", "Hitman HD Trilogy", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 8,83 GB <br> <b>Nota:</b> Incluye Silent Assassin, Contracts y Blood Money"],                     
                      ["recursos/letraH/homefront.webp", "Homefront", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 5,76 GB"],                    
                      ["recursos/letraH/heavy.webp", "Heavy Rain Director's Cut", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 28,10 GB"],                    
                     ];
