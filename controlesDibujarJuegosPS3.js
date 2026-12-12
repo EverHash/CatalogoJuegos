@@ -236,7 +236,7 @@ let arrayLetraHJuegosPS3 = [
                      ["recursos/letraH/half.webp", "Half-Life", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB <br> <b>Nota: </b> Emulado de PS2"],
                      ["recursos/letraH/hitman.jpg", "Hitman Absolution", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 16,30 GB"],                                                                       
                      ["recursos/letraH/homefront.webp", "Homefront", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                    
-                     ["recursos/letraH/heavy.webp", "Heavy Rain Director's Cut", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                    
+                     ["recursos/letraH/heavy.webp", "Heavy Rain Director's Cut", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, Lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 28,10 GB"],                    
                     ];
 
 let arrayLetraIJuegosPS3 = [
@@ -259,7 +259,7 @@ let arrayLetraKJuegosPS3 = [
                      ["recursos/letraK/killzone1.webp", "Killzone", "<b>Edad recomendada:</b> 16+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 3,45 GB"],
                      ["recursos/letraK/killzone2.jpg", "Killzone 2", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 12,30 GB"],
                      ["recursos/letraK/killzone3.webp", "Killzone 3", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia, lenguaje <br> <b>En español</b> <br> <b>Peso:</b> 41,80 GB"],
-                     ["recursos/letraK/killer.jpg", "Killer Is Dead", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                                                                       
+                     ["recursos/letraK/killer.jpg", "Killer Is Dead", "<b>Edad recomendada:</b> 18+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 5,46 GB"],                                                                       
                     ];
 
 let arrayLetraLJuegosPS3 = [
