@@ -331,6 +331,7 @@ let arrayLetraOJuegosPS3 = [
                     ];
 
 let arrayLetraPJuegosPS3 = [
+                     ["recursos/letraP/pes2013.jpg", "PES 2013 Pro Evolution Soccer", "<b>Edad recomendada:</b> 3+ <br> <b>Contenido:</b> N/A <br> <b>En español</b> <br> <b>Peso:</b> 7,75 GB"],                     
                      ["recursos/letraP/phineas.webp", "Phineas y Ferb - A Través de la 2da Dimension", "<b>Edad recomendada:</b> 7+ <br> <b>Contenido:</b> Violencia <br> <b>En español</b> <br> <b>Peso:</b> 17,10 GB"],
                      ["recursos/letraP/piratas.jpg", "Piratas del Caribe - En el Fin del Mundo", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Violencia, Apuestas <br> <b>En español</b> <br> <b>Peso:</b> 5,69 GB"],
                      ["recursos/letraP/portal.webp", "Portal 2", "<b>Edad recomendada:</b> 12+ <br> <b>Contenido:</b> Lenguaje, Violencia <br> <b>En español</b> <br> <b>Peso:</b> ? GB"],                     
